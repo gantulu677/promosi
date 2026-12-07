@@ -1,6 +1,6 @@
 # Video Promosi Apple The Exchange TRX — Prompt Produksi Google Vids
 
-**Versi dokumen:** 2.0  
+**Versi dokumen:** 2.1  
 **Status:** Prompt produksi yang boleh digunakan dan disunting dalam Google Vids  
 **Bahasa visual:** Arahan produksi dalam Bahasa Indonesia; dialog/narasi dalam Bahasa Melayu Malaysia  
 **Talent utama:** Afdila  
@@ -48,8 +48,8 @@ Gunakan teks berikut sebagai narasi Bahasa Melayu Malaysia. Kekalkan perkataan d
 
 1. **Hook:** Afdila memandang kamera dengan ekspresi terkejut dan teruja ketika menyebut diskaun.
 2. **Pengenalan:** Afdila memperkenalkan dirinya secara langsung kepada kamera.
-3. **Paparan produk:** Ketika menyebut promosi produk Apple, Afdila mengangkat tangan dan melakukan gerakan swipe ke samping. Gerakan itu menjadi transisi untuk memaparkan pilihan produk Apple.
-4. **Paparan promosi:** Tunjukkan montage produk Apple seperti iPhone, MacBook, iPad, Apple Watch dan AirPods. Gunakan hanya produk yang sesuai dengan bahan rujukan atau visual yang tersedia.
+3. **Paparan produk utama:** Ketika menyebut promosi produk Apple, Afdila mengangkat tangan dan melakukan satu gerakan swipe ke samping yang jelas. Tepat selepas swipe, kelima-lima produk muncul di ruang bahagian atas Afdila dalam frame yang sama: **iPhone, iMac, iPad, AirPods dan Apple Watch**.
+4. **Susunan produk:** Afdila kekal kelihatan sebagai karakter utama di bahagian bawah/tengah bawah frame. Kelima-lima produk dipaparkan melayang atau tersusun kemas di atas Afdila, dalam susunan seimbang dan tidak menutup wajah atau tubuhnya. Setiap produk mesti mudah dikenal pasti. Jangan gantikan iMac dengan MacBook atau tambah kategori produk lain.
 5. **CTA:** Kembali kepada Afdila. Afdila memandang kamera, tersenyum, kemudian menunjuk ke bawah ketika menyebut “Jadi, pesan segera!”
 6. **Penutup:** Tahan visual Afdila dan mesej CTA ringkas untuk seketika. Jangan paparkan website atau proses booking.
 
@@ -59,7 +59,9 @@ Gunakan teks berikut sebagai narasi Bahasa Melayu Malaysia. Kekalkan perkataan d
 - Pencahayaan terang dan semula jadi seperti suasana retail premium.
 - Pergerakan kamera stabil, sinematik dan tidak berlebihan.
 - Transisi swipe mesti selari dengan arah gerakan tangan Afdila.
-- Montage produk pantas tetapi setiap produk masih mudah dikenal pasti.
+- Selepas swipe, kelima-lima produk muncul serentak di atas karakter utama Afdila dalam satu komposisi yang jelas.
+- Afdila kekal kelihatan di bahagian bawah frame; produk berada di ruang atas, bukan menggantikan atau menutupi Afdila.
+- Pastikan produk yang dipaparkan tepat: iPhone, iMac, iPad, AirPods dan Apple Watch sahaja.
 - Elakkan efek glitch berlebihan, stiker komedi, visual sesak, atau animasi yang mengganggu mesej utama.
 - Jangan mereka bentuk semula produk Apple atau menghasilkan logo/produk yang cacat.
 
@@ -71,8 +73,8 @@ Masa di bawah ialah panduan relatif. Laraskan titik potong mengikut narasi seben
 |---|---|---|---|
 | Hook | “Diskaun sehingga 30 peratus. Wow!” | Close-up Afdila dengan ekspresi terkejut dan teruja; kamera bergerak sedikit keluar untuk memperlihatkan produk atau suasana kedai. | **DISKAUN SEHINGGA 30%** |
 | Intro | “Hai, saya Afdila. Hari ini saya nak sampaikan satu berita gembira untuk anda semua.” | Medium shot Afdila bercakap terus kepada kamera. Latar kedai premium dan kemas. | **Afdila** |
-| Swipe transition | “Semua produk Apple di Apple The Exchange TRX kini dengan diskaun sehingga 30 peratus.” | Afdila melakukan swipe ke samping. Ikut arah tangan dengan transisi yang bersih kepada montage produk Apple. | **APPLE THE EXCHANGE TRX** |
-| Product montage | Narasi promosi diteruskan | Paparkan iPhone, MacBook, iPad, Apple Watch dan AirPods dalam beberapa shot pendek. Boleh selang-selikan shot Afdila menunjuk produk. | **DISKAUN SEHINGGA 30%** |
+| Swipe + paparan lima produk | “Semua produk Apple di Apple The Exchange TRX kini dengan diskaun sehingga 30 peratus.” | Afdila melakukan swipe ke samping. Tepat selepas gerakan itu, lima produk muncul di ruang atas Afdila dalam frame yang sama: iPhone, iMac, iPad, AirPods dan Apple Watch. Afdila kekal sebagai karakter utama di bahagian bawah frame. | **APPLE THE EXCHANGE TRX** |
+| Paparan promosi | Narasi promosi diteruskan | Kekalkan kelima-lima produk di atas Afdila dengan susunan kemas dan seimbang. Berikan sedikit animasi kemunculan atau gerakan terapung yang halus; pastikan setiap produk jelas dan tidak menutup wajah Afdila. | **DISKAUN SEHINGGA 30%** |
 | CTA | “Jadi, pesan segera!” | Kembali kepada Afdila. Dia tersenyum dan menunjuk ke bawah dengan jelas. | **PESAN SEGERA!** |
 
 **Nota penyuntingan:** Klip AI Google Vids dijana dengan durasi minimum 3 saat bagi setiap klip. Jika storyboard memerlukan potongan 0.5–1.5 saat, hasilkan klip yang sesuai kemudian pendekkan dalam timeline editor. Jangan meminta Google Vids menjana klip AI berdurasi 0.8 saat.
@@ -83,7 +85,7 @@ Gunakan prompt berikut dalam fungsi storyboard / “Help me create” Google Vid
 
 > Create a premium, upbeat vertical 9:16 promotional video for Apple The Exchange TRX in Kuala Lumpur, featuring Afdila as the consistent female presenter. The video is in Malay (Malaysia), with a warm, confident and excited female delivery. The campaign message is a discount of up to 30 percent.
 >
-> Start with Afdila looking surprised and excited as she introduces the discount. Show her speaking directly to camera and introducing herself. When she explains the Apple promotion, show Afdila making a clear sideways hand-swipe gesture. Match the direction of her hand movement with a clean swipe transition that reveals a polished montage of Apple products, including iPhone, MacBook, iPad, Apple Watch and AirPods. Return to Afdila for the closing call to action: she smiles and points downward while saying, “Jadi, pesan segera!”
+> Start with Afdila looking surprised and excited as she introduces the discount. Show her speaking directly to camera and introducing herself. When she explains the Apple promotion, show Afdila making one clear sideways hand-swipe gesture. Immediately after the swipe, reveal exactly five Apple products together in the upper area of the frame above Afdila: iPhone, iMac, iPad, AirPods and Apple Watch. Keep Afdila visible as the main character in the lower part of the frame. Arrange the five products in a balanced, elegant floating display; each product must be recognizable and must not cover Afdila's face or body. Do not substitute MacBook for iMac and do not add other product categories. Return to Afdila for the closing call to action: she smiles and points downward while saying, “Jadi, pesan segera!”
 >
 > Use a clean, premium retail aesthetic, natural bright lighting, smooth camera movement, realistic product shots, elegant transitions and readable minimal text overlays. Keep Afdila's face, hairstyle, outfit, voice and appearance consistent in every scene. Use the supplied reference images to preserve her identity and the real store environment.
 >
@@ -103,13 +105,13 @@ Gunakan setiap prompt sebagai arahan klip berasingan. Pilih rujukan imej Afdila 
 
 > Vertical 9:16 medium shot of the same Afdila from the supplied reference image, speaking warmly and confidently to the camera inside a premium retail store environment matching the supplied location reference. Natural hand gestures, friendly smile, steady eye contact, smooth stable camera, bright natural lighting and clean composition. Preserve the same face, hairstyle and outfit. No generated text, subtitles, logos or watermarks.
 
-### Scene C — Gerakan swipe
+### Scene C — Swipe dan kemunculan lima produk di atas Afdila
 
-> Vertical 9:16 medium shot of the same Afdila from the supplied reference image. She looks toward the camera and performs one clear, deliberate sideways hand-swipe gesture across the frame to introduce the products. The hand movement must be physically natural, visible and easy to match with an editing transition. Keep the camera stable and the composition clean. Preserve Afdila's identity and outfit. No generated text, subtitles, logos or watermarks.
+> Vertical 9:16 medium-wide composition featuring the same Afdila from the supplied character reference as the main presenter. Keep Afdila visible in the lower center of the frame, with enough clear space above her head. She performs one clear, deliberate sideways hand-swipe gesture. Immediately after the swipe, make exactly five authentic Apple product visuals appear together in the upper area above Afdila: an iPhone, an iMac desktop computer, an iPad, AirPods and an Apple Watch. Arrange the five products in a clean, balanced floating showcase above the presenter, like a premium product display. Afdila remains visible beneath the products and remains the main character. The products must not cover her face or body. Use the supplied product reference images to preserve accurate product appearance. Do not show a MacBook, do not duplicate products, and do not add other product categories. Smooth coordinated reveal animation, stable camera, premium bright retail lighting. No generated text, subtitles, logos, or watermarks.
 
-### Scene D — Montage produk
+### Scene D — Paparan lima produk
 
-> Vertical 9:16 premium product commercial montage using the supplied authentic product reference images. Show elegant close-up shots of the referenced Apple products on a clean retail display, with realistic materials, accurate product proportions and refined reflections. Use smooth controlled camera slides and gentle changes of angle. Keep each product clearly visible. Do not invent product models, specifications, prices, discount labels or text. No fake logos, distorted screens, subtitles or watermarks.
+> Vertical 9:16 premium product showcase composition. Keep the same Afdila visible as the main character in the lower part of the frame. Display exactly five Apple products together above her: iPhone, iMac, iPad, AirPods and Apple Watch. Use the supplied authentic product reference images. Arrange them neatly in a balanced horizontal arc or two-level floating layout, with clear spacing so every product can be recognized. Give the products subtle elegant floating motion while Afdila remains steady and visible below. Accurate proportions, realistic materials and clean reflections. Do not substitute MacBook for iMac, do not add or remove any of the five product categories, and do not cover Afdila. No invented text, prices, discount labels, subtitles or watermarks.
 
 ### Scene E — CTA Afdila
 
@@ -121,7 +123,7 @@ Sediakan bahan rujukan berikut sebelum menjana klip:
 - Foto Afdila yang jelas sebagai rujukan identiti utama.
 - Foto tambahan Afdila dengan pakaian dan gaya yang sama jika tersedia.
 - Foto sebenar Apple The Exchange TRX untuk rujukan persekitaran.
-- Foto produk sebenar untuk setiap kategori produk yang mahu ditampilkan.
+- Foto rujukan produk sebenar bagi kelima-lima kategori: iPhone, iMac, iPad, AirPods dan Apple Watch.
 
 **Peraturan konsistensi:**
 - Gunakan rujukan Afdila yang sama pada semua scene.
@@ -189,7 +191,7 @@ Tandakan setiap item selepas semakan:
 
 ## 12. Rujukan konsep kreatif terdahulu
 
-Tiga konsep asal dikekalkan sebagai rujukan idea, bukan arahan yang mesti dicampurkan semuanya ke dalam satu video. Arah produksi utama versi ini ialah Afdila bercakap kepada kamera, swipe ke samping untuk memperlihatkan produk, kemudian menunjuk ke bawah untuk CTA.
+Tiga konsep asal dikekalkan sebagai rujukan idea, bukan arahan yang mesti dicampurkan semuanya ke dalam satu video. Arah produksi utama versi ini ialah Afdila bercakap kepada kamera, swipe ke samping untuk memunculkan iPhone, iMac, iPad, AirPods dan Apple Watch secara serentak di atas karakter utama Afdila, kemudian menunjuk ke bawah untuk CTA.
 
 ### Konsep v1.0 — High-Energy Retail & Kinetic Typography
 Rujukan untuk tenaga, hook yang kuat, tempo pantas dan tipografi kinetik. Gunakan secara terkawal; elakkan glitch dan grafik yang terlalu sesak.
