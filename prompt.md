@@ -1,6 +1,6 @@
 # Video Promosi Apple The Exchange TRX — Prompt Produksi Google Vids
 
-**Versi dokumen:** 2.1  
+**Versi dokumen:** 2.2  
 **Status:** Prompt produksi yang boleh digunakan dan disunting dalam Google Vids  
 **Bahasa visual:** Arahan produksi dalam Bahasa Indonesia; dialog/narasi dalam Bahasa Melayu Malaysia  
 **Talent utama:** Afdila  
@@ -16,6 +16,7 @@
 Buat video promosi yang kelihatan profesional, moden, ceria dan meyakinkan. Afdila bercakap terus kepada penonton, memperkenalkan promosi, kemudian menggunakan gerakan tangan swipe ke samping untuk memperlihatkan produk-produk Apple. Pada akhir video, Afdila menunjuk ke bawah sebagai isyarat CTA.
 
 Video mesti:
+- Menggunakan tiga gambar lampiran sebagai rujukan visual dengan fungsi yang berbeza: identiti Afdila, komposisi Afdila bersama lima produk Apple, dan paparan profil Instagram Apple The Exchange TRX di dalam simulasi telefon.
 - Menyampaikan promosi diskaun sehingga 30 peratus dengan jelas.
 - Memperkenalkan Afdila pada bahagian awal.
 - Menunjukkan produk Apple selepas gerakan swipe Afdila.
@@ -75,6 +76,7 @@ Masa di bawah ialah panduan relatif. Laraskan titik potong mengikut narasi seben
 | Intro | “Hai, saya Afdila. Hari ini saya nak sampaikan satu berita gembira untuk anda semua.” | Medium shot Afdila bercakap terus kepada kamera. Latar kedai premium dan kemas. | **Afdila** |
 | Swipe + paparan lima produk | “Semua produk Apple di Apple The Exchange TRX kini dengan diskaun sehingga 30 peratus.” | Afdila melakukan swipe ke samping. Tepat selepas gerakan itu, lima produk muncul di ruang atas Afdila dalam frame yang sama: iPhone, iMac, iPad, AirPods dan Apple Watch. Afdila kekal sebagai karakter utama di bahagian bawah frame. | **APPLE THE EXCHANGE TRX** |
 | Paparan promosi | Narasi promosi diteruskan | Kekalkan kelima-lima produk di atas Afdila dengan susunan kemas dan seimbang. Berikan sedikit animasi kemunculan atau gerakan terapung yang halus; pastikan setiap produk jelas dan tidak menutup wajah Afdila. | **DISKAUN SEHINGGA 30%** |
+| Simulasi Instagram | Selepas mesej promosi diperkenalkan dan sebelum CTA | Paparkan sebuah telefon pintar secara visual. Tunjukkan animasi pengguna membuka aplikasi Instagram, kemudian paparkan screenshot rujukan profil/toko Instagram Apple The Exchange TRX pada skrin telefon. Telefon dan skrin mesti kelihatan jelas; jangan mereka profil, nama akaun, foto atau butiran yang tidak terdapat dalam gambar rujukan. Ini ialah simulasi visual di dalam video, bukan rakaman interaktif sebenar. | Tiada teks tambahan; kekalkan kandungan Instagram daripada gambar rujukan. |
 | CTA | “Jadi, pesan segera!” | Kembali kepada Afdila. Dia tersenyum dan menunjuk ke bawah dengan jelas. | **PESAN SEGERA!** |
 
 **Nota penyuntingan:** Klip AI Google Vids dijana dengan durasi minimum 3 saat bagi setiap klip. Jika storyboard memerlukan potongan 0.5–1.5 saat, hasilkan klip yang sesuai kemudian pendekkan dalam timeline editor. Jangan meminta Google Vids menjana klip AI berdurasi 0.8 saat.
@@ -85,7 +87,7 @@ Gunakan prompt berikut dalam fungsi storyboard / “Help me create” Google Vid
 
 > Create a premium, upbeat vertical 9:16 promotional video for Apple The Exchange TRX in Kuala Lumpur, featuring Afdila as the consistent female presenter. The video is in Malay (Malaysia), with a warm, confident and excited female delivery. The campaign message is a discount of up to 30 percent.
 >
-> Start with Afdila looking surprised and excited as she introduces the discount. Show her speaking directly to camera and introducing herself. When she explains the Apple promotion, show Afdila making one clear sideways hand-swipe gesture. Immediately after the swipe, reveal exactly five Apple products together in the upper area of the frame above Afdila: iPhone, iMac, iPad, AirPods and Apple Watch. Keep Afdila visible as the main character in the lower part of the frame. Arrange the five products in a balanced, elegant floating display; each product must be recognizable and must not cover Afdila's face or body. Do not substitute MacBook for iMac and do not add other product categories. Return to Afdila for the closing call to action: she smiles and points downward while saying, “Jadi, pesan segera!”
+> Start with Afdila looking surprised and excited as she introduces the discount. Show her speaking directly to camera and introducing herself. When she explains the Apple promotion, show Afdila making one clear sideways hand-swipe gesture. Immediately after the swipe, reveal exactly five Apple products together in the upper area of the frame above Afdila: iPhone, iMac, iPad, AirPods and Apple Watch. Keep Afdila visible as the main character in the lower part of the frame. Arrange the five products in a balanced, elegant floating display; each product must be recognizable and must not cover Afdila's face or body. Do not substitute MacBook for iMac and do not add other product categories. After the product showcase, include a short realistic smartphone simulation: show a phone, animate the user opening Instagram, then display the supplied Instagram store/profile screenshot for Apple The Exchange TRX clearly inside the phone screen. Treat the screenshot as the exact visual reference for the account; do not invent profile details or replace it with a generic Instagram page. Then return to Afdila for the closing call to action: she smiles and points downward while saying, “Jadi, pesan segera!”
 >
 > Use a clean, premium retail aesthetic, natural bright lighting, smooth camera movement, realistic product shots, elegant transitions and readable minimal text overlays. Keep Afdila's face, hairstyle, outfit, voice and appearance consistent in every scene. Use the supplied reference images to preserve her identity and the real store environment.
 >
@@ -113,17 +115,23 @@ Gunakan setiap prompt sebagai arahan klip berasingan. Pilih rujukan imej Afdila 
 
 > Vertical 9:16 premium product showcase composition. Keep the same Afdila visible as the main character in the lower part of the frame. Display exactly five Apple products together above her: iPhone, iMac, iPad, AirPods and Apple Watch. Use the supplied authentic product reference images. Arrange them neatly in a balanced horizontal arc or two-level floating layout, with clear spacing so every product can be recognized. Give the products subtle elegant floating motion while Afdila remains steady and visible below. Accurate proportions, realistic materials and clean reflections. Do not substitute MacBook for iMac, do not add or remove any of the five product categories, and do not cover Afdila. No invented text, prices, discount labels, subtitles or watermarks.
 
-### Scene E — CTA Afdila
+### Scene E — Simulasi telefon membuka Instagram
+
+> Vertical 9:16 polished promotional video shot. Show a modern smartphone clearly in the frame, held naturally or presented in a clean floating phone mockup. Animate a simple, believable sequence of the phone being unlocked or its home screen appearing, then the Instagram app being opened. Transition to the supplied third reference image showing the Instagram profile/store for Apple The Exchange TRX, displayed accurately within the phone screen. Preserve the screenshot content and proportions; do not invent an account name, username, follower count, posts, prices, links or other interface details. Keep the phone screen readable and facing the camera with minimal glare and no warped perspective. This is a visual simulation inside the promotional video, not a real interactive app session. No extra call-to-action, website, QR code or booking screen.
+
+### Scene F — CTA Afdila
 
 > Vertical 9:16 medium close-up of the same Afdila from the supplied reference image. She looks directly into the camera, smiles warmly and makes one clear downward pointing gesture with her hand to invite the viewer to take action. Hold the final pose briefly with clean negative space for an editor-added call-to-action overlay. Premium bright retail lighting, natural movement, stable camera, consistent face and outfit. No website, URL, QR code, booking interface, generated text, subtitles, logos or watermarks.
 
-## 7. Konsistensi karakter dan bahan rujukan
+## 7. Tiga gambar lampiran dan bahan rujukan
 
-Sediakan bahan rujukan berikut sebelum menjana klip:
-- Foto Afdila yang jelas sebagai rujukan identiti utama.
-- Foto tambahan Afdila dengan pakaian dan gaya yang sama jika tersedia.
-- Foto sebenar Apple The Exchange TRX untuk rujukan persekitaran.
-- Foto rujukan produk sebenar bagi kelima-lima kategori: iPhone, iMac, iPad, AirPods dan Apple Watch.
+Gunakan tiga gambar lampiran yang disediakan sebagai rujukan utama. Setiap gambar mempunyai fungsi khusus dan tidak boleh saling menggantikan:
+
+1. **Gambar Afdila:** Rujukan identiti karakter utama. Kekalkan wajah, rambut, penampilan dan pakaian Afdila mengikut gambar ini pada semua scene yang menampilkan Afdila.
+2. **Gambar Afdila bersama lima produk Apple di atasnya:** Rujukan komposisi selepas gerakan swipe. Kekalkan Afdila di bahagian bawah frame dan tepat lima produk di ruang atasnya: iPhone, iMac, iPad, AirPods dan Apple Watch. Gunakan sebagai panduan susunan, skala dan hubungan kedudukan karakter-produk.
+3. **Gambar paparan Instagram Apple The Exchange TRX:** Rujukan kandungan skrin telefon untuk scene simulasi Instagram. Paparkan gambar ini di dalam mockup telefon selepas animasi membuka aplikasi Instagram. Jangan sekadar memaparkan screenshot sebagai gambar penuh di luar telefon; penonton mesti melihatnya sebagai kandungan pada skrin telefon.
+
+Sediakan juga foto sebenar Apple The Exchange TRX untuk rujukan persekitaran jika tersedia, serta foto produk sebenar bagi kelima-lima kategori: iPhone, iMac, iPad, AirPods dan Apple Watch.
 
 **Peraturan konsistensi:**
 - Gunakan rujukan Afdila yang sama pada semua scene.
@@ -177,6 +185,10 @@ Tandakan setiap item selepas semakan:
 - [ ] Afdila kelihatan konsisten dalam semua scene.
 - [ ] Gerakan swipe berlaku ketika narasi promosi produk.
 - [ ] Montage menunjukkan produk dengan bentuk dan paparan yang munasabah.
+- [ ] Gambar Afdila digunakan sebagai rujukan identiti karakter.
+- [ ] Gambar Afdila bersama lima produk digunakan sebagai rujukan komposisi selepas swipe.
+- [ ] Gambar Instagram dipaparkan di dalam simulasi telefon selepas aplikasi Instagram dibuka.
+- [ ] Kandungan screenshot Instagram tidak diubah atau direka semula.
 - [ ] Gerakan menunjuk ke bawah selari dengan CTA.
 - [ ] Teks “DISKAUN SEHINGGA 30%” dan “PESAN SEGERA!” tepat dan mudah dibaca.
 - [ ] Tiada website, URL, QR code atau paparan booking.
