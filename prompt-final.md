@@ -52,74 +52,177 @@ Gunakan narasi Bahasa Melayu Malaysia dengan suara wanita yang ceria, yakin, mes
 
 ## 4. Prompt induk Google Vids
 
-Salin prompt induk berikut ke Google Vids. Lampirkan ketiga gambar rujukan sebelum menjana video.
+Salin prompt induk berikut ke Google Vids. Lampirkan ketiga gambar rujukan sebelum menjana video. Setiap gambar mempunyai fungsi khusus yang tidak boleh ditukar.
 
-### Prompt induk
+### Prompt induk — Reference-Locked Production
 
-Create a polished, realistic, premium 15-second vertical promotional video for Apple The Exchange TRX, Kuala Lumpur. The final output must be exactly 15 seconds long, in 9:16 portrait format (1080 × 1920). This is a single coherent advertisement with one presenter, one continuous narration, and a clear beginning, product reveal, and closing call to action.
+Create a polished, realistic, premium 15-second vertical promotional video for Apple The Exchange TRX, Kuala Lumpur. The final video must be exactly 15.0 seconds, 9:16 portrait, 1080 × 1920. Create one coherent Instagram advertisement with Afdila as the only presenter, one continuous narration track, a clear product reveal, a brief smartphone Instagram shot, and a strong closing call to action.
 
-**REFERENCE IMAGE INSTRUCTIONS — follow precisely**
+#### A. REFERENCE IMAGE LOCK — THREE IMAGES, THREE DISTINCT ROLES
 
-Use all three supplied reference images and assign each image only to its specified purpose:
+Use the three supplied images as fixed visual references. Never merge their roles or use one image for another image's purpose.
 
-1. **Afdila portrait:** the sole identity reference for the presenter. Preserve her recognizable face, skin tone, hairstyle, outfit, and overall appearance throughout every shot. Do not replace her with another person or create alternate versions of her.
-2. **Afdila with five Apple products:** the composition reference for the product reveal. Match the arrangement and visual balance as closely as possible while keeping Afdila visible beneath the products.
-3. **Apple The Exchange TRX Instagram profile screenshot:** use this exact screenshot as the screen content in the smartphone shot. Place it inside the phone display with correct proportions. Do not recreate, redesign, paraphrase, or invent any account information. Do not show the screenshot floating full-screen outside the phone.
+**IMAGE 1 — AFDILA CHARACTER IDENTITY**
+- Use Image 1 as the primary and authoritative identity reference for Afdila in all presenter shots.
+- Preserve her recognizable face, facial proportions, skin tone, hairstyle, outfit, and overall appearance.
+- Afdila must look like the same person in every scene, including the opening, introduction, and final CTA.
+- Do not replace, redesign, beautify into a different person, duplicate, or generate an alternative presenter.
 
-**PRESENTER AND PERFORMANCE**
+**IMAGE 2 — AFDILA + FIVE-PRODUCT COMPOSITION**
+- Use Image 2 as the authoritative visual and layout reference specifically for the product-reveal scene.
+- This image depicts the same Afdila with five Apple products positioned above her.
+- Reproduce its composition, subject placement, product arrangement, relative scale, and visual balance as closely as possible.
+- Keep Afdila visible beneath the products; do not cover her face.
+- Treat Image 2 as a composition reference, not as permission to create a second or different character.
+- The five product categories are exactly: iPhone, iMac, iPad, AirPods, and Apple Watch.
+- Do not substitute MacBook for iMac. Do not add, remove, duplicate, or introduce another product category.
 
-Afdila is the only presenter. She faces the camera and speaks directly to the audience with a cheerful, welcoming, confident delivery. Use a natural female voice in Bahasa Melayu Malaysia. Her lip movement should look natural and align with the spoken words whenever she is visible speaking. Keep her face, clothing, hairstyle, and body proportions consistent between shots.
+**IMAGE 3 — SMARTPHONE DISPLAYING INSTAGRAM**
+- Use Image 3 as the visual reference for the smartphone shot and as the exact source of the Instagram screen content.
+- Show a physical smartphone within the video frame. The Instagram profile must appear inside the phone's display.
+- Preserve the screenshot's original visible content, proportions, account details, and layout. Do not recreate, redesign, paraphrase, or invent account information.
+- Do not show the screenshot as a full-screen standalone image outside the phone.
+- Do not use Image 3 as a character or product reference.
 
-**EXACT 15-SECOND EDITING PLAN**
+#### B. FOUR PRODUCTION CONTROL LAYERS
 
-- **0.0–3.0s — Opening hook:** Medium close-up of Afdila looking into the camera. She begins with an energetic, pleasantly surprised expression. Deliver the discount hook immediately. Keep the framing stable and leave clean space for the discount overlay.
-- **3.0–5.0s — Presenter introduction:** Continue on Afdila in the same setting and outfit. She smiles and introduces herself naturally. Use a subtle camera push-in only if it does not distort her face.
-- **5.0–6.0s — Swipe transition:** Afdila performs one deliberate, clearly visible sideways swipe with her hand. The movement should be a single smooth gesture, not repeated. Use the direction of her hand movement to motivate the product reveal.
-- **6.0–10.0s — Product reveal:** Reveal exactly five products together above Afdila: **iPhone, iMac, iPad, AirPods, and Apple Watch**. Afdila remains visible in the lower portion of the frame. Keep every product recognizable, visually separate, and fully inside the frame. Match the supplied composition reference. Do not replace iMac with MacBook. Do not add MacBook, accessories, or any other product category. Use a clean, elegant reveal; avoid chaotic spinning, excessive particles, or products covering Afdila's face.
-- **10.0–12.0s — Instagram on smartphone:** Show a modern smartphone in a clear, front-facing view. The phone enters cleanly, then its screen transitions to the supplied Instagram profile screenshot. The screenshot must be fitted inside the phone screen, remain legible for the available duration, and preserve its original content and proportions. Keep the phone steady; do not generate fake Instagram posts, account names, follower counts, buttons, or interface details.
-- **12.0–15.0s — Closing CTA:** Cut back to Afdila, maintaining the same identity and outfit. She smiles, looks into the camera, and points downward clearly while delivering the final call to action. Hold the final pose briefly so the CTA is easy to understand.
+1. **Character Lock:** Image 1 controls Afdila's identity in every scene.
+2. **Composition Lock:** Image 2 controls the arrangement of Afdila and exactly five products in the reveal.
+3. **Device Visual Lock:** Image 3 controls the smartphone and Instagram-screen presentation.
+4. **Motion & Timeline Control:** follow the shot order, timings, gestures, and transitions below. Do not invent extra scenes.
 
-**EXACT VOICE-OVER — DO NOT REWRITE**
+When visual instructions conflict, preserve the assigned reference-image role first, then preserve the 15-second timeline and the exact product count.
 
-Use this exact narration in Bahasa Melayu Malaysia, with a cheerful, confident female voice. Speak naturally and briskly enough to fit the 15-second edit without sounding rushed. Do not add, remove, repeat, translate, or improvise words:
+#### C. PRESENTER PERFORMANCE AND CONTINUITY
+
+Afdila is the sole presenter and remains the visual hero. She looks toward the camera and speaks naturally with a cheerful, welcoming, confident delivery. Use a female voice in Bahasa Melayu Malaysia. Keep face, hairstyle, outfit, skin tone, and body proportions consistent across all presenter shots. Use natural facial expressions, realistic hands, and controlled gestures. Avoid face drift, clothing changes, duplicated limbs, extra fingers, and abrupt changes in lighting or camera perspective.
+
+#### D. EXACT 15-SECOND SHOT PLAN
+
+**0.0–3.0s — Promotional hook**
+- Start immediately with Afdila from Image 1, in a medium close-up facing the camera.
+- Her expression is pleasantly excited and engaging.
+- Deliver: “Wow! Diskaun sehingga 30 peratus!”
+- Leave clean negative space for the editor-added overlay “DISKAUN SEHINGGA 30%”.
+- Keep the opening visually direct; no intro card or unrelated establishing shot.
+
+**3.0–5.0s — Presenter introduction**
+- Continue with the same Afdila, same identity, hairstyle, and outfit.
+- She smiles naturally and introduces herself to camera.
+- Deliver: “Hai, saya Afdila.”
+- Use a stable medium shot or a very subtle camera push-in that does not distort her face.
+
+**5.0–6.0s — Single swipe transition**
+- Afdila performs exactly one clear sideways swipe gesture.
+- The hand movement motivates the transition into the product composition.
+- Keep the hand anatomically correct and visible long enough to read as one swipe.
+- Do not repeat the gesture or create extra arms/fingers.
+
+**6.0–10.0s — Five Apple products**
+- Transition to the composition in Image 2.
+- Afdila remains the same main character in the lower part of the frame.
+- Show exactly five distinct product categories above her: iPhone, iMac, iPad, AirPods, and Apple Watch.
+- Match Image 2's arrangement and spacing. Keep every product recognizable, separated, and fully within the frame.
+- Do not cover Afdila's face. No MacBook, no extra accessories presented as additional products, no duplicates, and no sixth category.
+- Deliver the continuing narration: “Dapatkan produk Apple pilihan anda di Apple The Exchange TRX.”
+- Use an elegant, coordinated reveal; avoid chaotic spinning, excessive particles, or distracting motion.
+
+**10.0–12.0s — Smartphone Instagram visual**
+- Cut cleanly to a clearly visible smartphone, shown at a readable front-facing angle.
+- Show a brief, believable action of opening Instagram, then display the exact supplied Image 3 screenshot inside the phone screen.
+- Keep the phone steady and the screenshot legible for the available time.
+- Preserve the screenshot's content and aspect ratio; do not fabricate interface elements, account names, usernames, follower counts, posts, or buttons.
+- Never display the screenshot as a full-frame image outside the phone.
+
+**12.0–15.0s — Final CTA**
+- Return to Afdila, matching Image 1's identity and appearance.
+- She looks into the camera, smiles, and makes one clear downward-pointing gesture.
+- Deliver: “Jadi, pesan segera!”
+- Hold the final pose briefly. The “PESAN SEGERA!” overlay must remain readable until the last frame.
+- No additional end card or new scene.
+
+#### E. EXACT VOICE-OVER — DO NOT REWRITE
+
+Use this exact narration in Bahasa Melayu Malaysia, with a cheerful, confident female voice. Do not add, remove, repeat, translate, or improvise any words:
 
 “Wow! Diskaun sehingga 30 peratus! Hai, saya Afdila. Dapatkan produk Apple pilihan anda di Apple The Exchange TRX. Jadi, pesan segera!”
 
-**VOICE-OVER TIMING GUIDE**
+Voice direction:
+- Natural Malaysian Malay pronunciation and intonation.
+- Clear articulation, warm energy, and professional promotional delivery.
+- Emphasize “30 peratus” and pronounce “Apple The Exchange TRX” clearly.
+- Keep one consistent voice identity throughout.
+- Do not rush to the point that words become unclear.
 
-- 0.0–2.2s: “Wow! Diskaun sehingga 30 peratus!”
-- 2.2–4.2s: “Hai, saya Afdila.”
-- 4.2–11.8s: “Dapatkan produk Apple pilihan anda di Apple The Exchange TRX.”
+**Timing guide (targets, not permission to omit words):**
+- 0.0–2.7s: “Wow! Diskaun sehingga 30 peratus!”
+- 2.7–4.8s: “Hai, saya Afdila.”
+- 4.8–11.8s: “Dapatkan produk Apple pilihan anda di Apple The Exchange TRX.”
 - 11.8–15.0s: “Jadi, pesan segera!”
 
-Treat these as timing targets, not permission to omit words. Keep the narration as one continuous, clean voice track across the visual transitions. If the generated speech does not fit, adjust pacing and edit timing while preserving every word and the exact 15-second final duration.
+Keep the narration as one continuous, clean voice track across visual cuts. If speech generation cannot fit naturally, adjust delivery pacing and edit timing while preserving every word and the exact final duration of 15.0 seconds.
 
-**ON-SCREEN TEXT**
+#### F. ON-SCREEN TEXT
 
-Add only these short editor-controlled overlays, spelled exactly as written:
-
+Use only these editor-controlled overlays, spelled exactly:
 - “DISKAUN SEHINGGA 30%” — opening hook.
-- “Afdila” — presenter introduction.
+- “Afdila” — introduction.
 - “APPLE THE EXCHANGE TRX” — product reveal.
-- “PESAN SEGERA!” — closing CTA.
+- “PESAN SEGERA!” — final CTA.
 
-Use a clean, high-contrast typeface, consistent alignment, and safe margins. Keep text away from Afdila's face and the products. Do not ask the video model to invent or render additional text. Add overlays in the editor if generated text is inaccurate.
+Use clean, high-contrast typography, consistent alignment, and mobile-safe margins. Keep text away from Afdila's face and the products. Prefer adding overlays in the editor rather than relying on AI-generated lettering. Do not generate additional claims or text.
 
-**VISUAL STYLE AND CAMERA**
+#### G. CAMERA, VISUAL STYLE, AND EDITING
 
-Premium Apple-style retail advertising: clean composition, bright natural-looking light, realistic materials, accurate product silhouettes, smooth controlled camera movement, polished transitions, and restrained motion graphics. Maintain consistent exposure, color, and visual continuity across all scenes. Keep the main subject and important content within the central mobile-safe area. Avoid distorted hands, extra fingers, warped devices, duplicate products, flicker, abrupt zooms, illegible screens, and inconsistent presenter appearance.
+Use a premium Apple-inspired retail advertising aesthetic: clean composition, bright natural-looking light, realistic materials, accurate product silhouettes, restrained motion graphics, and smooth controlled transitions. Maintain consistent exposure, color, and visual continuity. Keep important subjects inside the central mobile-safe area. Avoid excessive zoom, shaky camera, warped perspective, flicker, distorted hands, extra fingers, deformed devices, duplicate products, unreadable phone screens, and inconsistent presenter appearance.
 
-**AUDIO AND MIX**
+Each shot should have one clear visual focus. Do not add decorative effects that compete with Afdila, the five products, or the phone screen.
 
-Use the exact voice-over as the dominant audio. Add subtle upbeat instrumental background music at a low level, with a restrained swipe/reveal sound effect if appropriate. Do not let music or effects mask the narration. No additional spoken dialogue, crowd voices, or sound bites.
+#### H. AUDIO AND MIX
 
-**STRICT EXCLUSIONS**
+- The exact voice-over is the dominant audio element.
+- Use subtle upbeat instrumental background music at a low level.
+- A restrained whoosh may accompany the single swipe.
+- A soft reveal sound may accompany the five products appearing.
+- A subtle tap sound may accompany the Instagram opening.
+- No sound effect may mask any spoken word.
+- No extra dialogue, crowd voices, or additional voice-over.
 
-Do not show a website, URL, QR code, booking page, booking instructions, or another CTA. Do not invent prices, product specifications, stock availability, warranty claims, or promotional terms beyond the stated discount of up to 30%. Do not add extra products or change the five specified product categories. Do not alter the supplied Instagram screenshot. Do not add subtitles or captions that change the narration.
+#### I. STRICT EXCLUSIONS
 
-**FINAL DELIVERY CHECK**
+Do not:
+- Mix or interchange the three reference-image roles.
+- Change or replace Afdila's identity.
+- Add another presenter or duplicate Afdila.
+- Show more or fewer than the five specified product categories.
+- Replace iMac with MacBook.
+- Display Instagram outside the smartphone scene.
+- Alter or invent details in the supplied Instagram screenshot.
+- Invent prices, product specifications, stock availability, warranty claims, or promotional terms beyond “diskaun sehingga 30 peratus”.
+- Add a website, URL, QR code, booking page, booking instructions, or another CTA.
+- Add unrelated scenes, extra opening cards, or an end card.
+- Extend the final video beyond 15.0 seconds.
+- Add subtitles or captions that change the approved narration.
 
-Before export, verify: duration is exactly 15.0 seconds; format is vertical 9:16 at 1080 × 1920; all narration words are present and intelligible; Afdila's appearance is consistent; exactly five specified Apple products appear in the product reveal; Afdila remains visible below them; the supplied Instagram screenshot is shown inside the smartphone; and the final downward-pointing CTA is clear. Export one finished video with no extra opening or end card.
+#### J. FINAL QUALITY CONTROL BEFORE EXPORT
+
+Verify all of the following:
+1. Final duration is exactly 15.0 seconds.
+2. Video is vertical 9:16 at 1080 × 1920.
+3. Image 1 is used for Afdila's identity throughout all presenter shots.
+4. Image 2 is used for the product-scene composition.
+5. Exactly five categories appear: iPhone, iMac, iPad, AirPods, and Apple Watch.
+6. Afdila remains visible beneath the products and her face is not obstructed.
+7. Image 3 appears inside a physical smartphone screen.
+8. Instagram screenshot content is preserved and not fabricated.
+9. Afdila performs one sideways swipe and one clear downward-pointing CTA gesture.
+10. Every word of the approved narration is present, clear, and in Bahasa Melayu Malaysia.
+11. All overlays are correctly spelled and readable.
+12. Music and sound effects do not overpower narration.
+13. No prohibited website, URL, QR code, booking instruction, or unsupported promotional claim appears.
+
+**FINAL CREATIVE DIRECTION:** Afdila is the hero of the advertisement. Image 1 locks her identity, Image 2 locks the Afdila-plus-five-products composition, and Image 3 locks the smartphone Instagram visual. Keep these roles separate. Prioritize reference fidelity, character continuity, exact product count, readable Instagram-on-phone presentation, and clear storytelling over unnecessary visual effects.
+
 ## 5. Prompt klip AI mengikut scene
 
 Jana klip mengikut scene jika Google Vids memerlukan klip berasingan. Durasi klip boleh dijana lebih panjang jika perlu, kemudian potong tepat mengikut timeline dalam editor.
